@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meet App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Meet App</h1>
+
+    <div id="entry-screen">
+      <input type="text" id="username" placeholder="Enter your name" />
+      <button id="createBtn">Create Meeting</button>
+      <button id="joinBtn">Join Meeting</button>
+      <input type="text" id="roomId" placeholder="Enter room ID to join" />
+    </div>
+
+    <div id="meeting-screen" class="hidden">
+      <h2 id="roomTitle"></h2>
+      <div id="videos"></div>
+      <button id="leaveBtn">Leave Meeting</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
